@@ -43,7 +43,7 @@ enum Commands {
     /// List packages available in a catalog TOML file
     List {
         /// Path to a catalog TOML containing [[packages]] entries
-        #[arg(long, default_value = "packages.toml")]
+        #[arg(long, default_value = "/etc/llpi/packages.toml")]
         catalog: String,
     },
 
